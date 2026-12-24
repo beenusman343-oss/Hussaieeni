@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Surprise for Dina Fateemah</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #020b24, #071b49, #102d65);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 22px 10px;
+    background: rgba(0,0,0,0.25);
+    position: relative;
+    z-index: 5;
+}
+
+nav a {
+    color: #f5d77b;
+    text-decoration: none;
+    padding: 10px 17px;
+    border: 1px solid #d4af37;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #d4af37;
+    color: #061333;
+}
+
+/* Main content */
+.container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 18px;
+    position: relative;
+    z-index: 2;
+}
+
+.content {
+    max-width: 650px;
+    padding: 35px 22px;
+    border: 1px solid #d4af37;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.06);
+    box-shadow: 0 0 30px rgba(212,175,55,0.2);
+}
+
+.gift {
+    font-size: 75px;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    color: #f5d77b;
+    font-size: clamp(30px, 6vw, 48px);
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #e5e9f5;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+button {
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #d4af37, #ffe9a3);
+    color: #061333;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 18px rgba(212,175,55,0.3);
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px rgba(255,215,0,0.6);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #d4af37;
+    font-size: 14px;
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    z-index: 10;
+}
+
+.popup-box {
+    background: linear-gradient(145deg, #071b49, #102d65);
+    border: 2px solid #d4af37;
+    border-radius: 22px;
+    padding: 30px 23px;
+    max-width: 520px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(212,175,55,0.3);
+    animation: appear 0.5s ease;
+}
+
+.popup-box h2 {
+    color: #f5d77b;
+    margin-bottom: 18px;
+    font-size: 27px;
+}
+
+.popup-box p {
+    color: #f0f2fa;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.dua {
+    color: #ffe9a3 !important;
+    font-style: italic;
+}
+
+.close-btn {
+    margin-top: 10px;
+    padding: 11px 25px;
+}
+
+/* Falling stars */
+.star {
+    position: fixed;
+    top: -20px;
+    color: #ffe9a3;
+    pointer-events: none;
+    z-index: 1;
+    animation: fall linear forwards;
+    text-shadow: 0 0 10px gold;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media(max-width: 480px) {
+    nav {
+        gap: 7px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .content {
+        padding: 28px 17px;
+    }
+
+    .popup-box {
+        padding: 25px 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="wishes.html">Wishes</a>
+    <a href="moments.html">Moments</a>
+    <a href="surprise.html">Surprise</a>
+</nav>
+
+<!-- Main Section -->
+<main class="container">
+    <div class="content">
+
+        <div class="gift">🎁</div>
+
+        <h1>Special Surprise!</h1>
+
+        <p class="subtitle">
+            Dina Fateemah, something special is waiting for you.
+            This little surprise carries beautiful wishes,
+            sincere prayers and warm birthday greetings.
+        </p>
+
+        <button onclick="openSurprise()">
+            OPEN YOUR SURPRISE ✨
+        </button>
+
+    </div>
+</main>
+
+<footer>
+    Made with respect and good wishes by Cyber Hussaieen
+    <br>
+    © 2026 | Birthday Surprise
+</footer>
+
+<!-- Popup -->
+<div class="popup" id="surprisePopup"
+     onclick="closeOutside(event)">
+
+    <div class="popup-box">
+
+        <h2>🎉 Happy Birthday, Dina Fateemah! 🎉</h2>
+
+        <p>
+            Dear Dina Fateemah,
+            today is a special day to celebrate you.
+            May this new chapter of your life bring you
+            countless reasons to be grateful.
+        </p>
+
+        <p>
+            May you continue to grow in wisdom, kindness
+            and good character. May your dreams be guided
+            by purpose, and may your efforts lead to success.
+        </p>
+
+        <p class="dua">
+            May Allah bless you with good health,
+            beneficial knowledge, peace of mind and a
+            beautiful future. May He protect you, guide
+            your steps, bless your family and grant you
+            success in this world and the Hereafter.
+        </p>
+
+        <p class="dua">
+            May Allah accept your prayers, forgive your
+            shortcomings and fill your life with barakah.
+            Ameen Ya Rabbal Alameen. 🤲
+        </p>
+
+        <p>
+            Enjoy your special day!
+            Keep being a source of kindness and goodness.
+        </p>
+
+        <button class="close-btn" onclick="closeSurprise()">
+            CLOSE ✨
+        </button>
+
+    </div>
+</div>
+
+<script>
+// Open popup
+function openSurprise() {
+    document.getElementById("surprisePopup").style.display = "flex";
+}
+
+// Close popup
+function closeSurprise() {
+    document.getElementById("surprisePopup").style.display = "none";
+}
+
+// Close when clicking outside the box
+function closeOutside(event) {
+    if (event.target.id === "surprisePopup") {
+        closeSurprise();
+    }
+}
+
+// Falling golden stars
+function createStar() {
+    const star = document.createElement("div");
+
+    star.className = "star";
+    star.innerHTML = "✦";
+
+    star.style.left = Math.random() * 100 + "vw";
+    star.style.fontSize = (Math.random() * 15 + 8) + "px";
+    star.style.animationDuration = (Math.random() * 4 + 3) + "s";
+
+    document.body.appendChild(star);
+
+    setTimeout(() => {
+        star.remove();
+    }, 7000);
+}
+
+setInterval(createStar, 300);
+</script>
+
+</body>
+</html>

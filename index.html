@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Dear Fateemah</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;font-family:Georgia,serif;color:#fff8e7;text-align:center;overflow-x:hidden;background:radial-gradient(circle at 20% 20%,#263d65,transparent 40%),radial-gradient(circle at 80% 80%,#263d65,transparent 40%),linear-gradient(135deg,#050b1c,#101e3c,#071126)}
+nav{padding:22px;background:#ffffff10;border-bottom:1px solid #d4af6744;backdrop-filter:blur(15px);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+nav a{color:#f4e6c1;text-decoration:none;margin:7px}
+nav a:hover{color:#e5bd70}
+.logo{font-size:27px;color:#e5bd70;font-weight:bold}
+.hero{padding:100px 20px}
+h1{font-size:clamp(38px,8vw,75px);margin:30px 0;text-shadow:0 0 25px #d4af6744}
+h1 span{color:#e5bd70}
+p{line-height:1.9;color:#e3e7f2}
+.btn{display:inline-block;padding:16px 32px;margin:25px;border-radius:40px;background:linear-gradient(100deg,#b88a3c,#f3d58d);color:#101b32;font-weight:bold;text-decoration:none}
+footer{padding:25px;color:#e5bd70}
+.star{position:fixed;top:-30px;color:#ffe5a0;text-shadow:0 0 15px gold;pointer-events:none;z-index:5;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+@media(max-width:600px){nav{justify-content:center;gap:10px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">DF ✨</div>
+<div>
+<a href="index.html">Home</a>
+<a href="wishes.html">Wishes</a>
+<a href="moments.html">Moments</a>
+<a href="surprise.html">Surprise</a>
+</div>
+</nav>
+
+<section class="hero">
+<p>✦ A SPECIAL CELEBRATION ✦</p>
+<h1>Happy Birthday<br><span>Dina Fateemah</span> 👑</h1>
+<p>May your life shine brighter than the stars.<br>
+May happiness, success and blessings follow you always.</p>
+<a href="wishes.html" class="btn">Open Your Wishes →</a>
+<br><br>
+<p>With warm wishes from</p>
+<h2 style="color:#e5bd70">Hussaini Usman</h2>
+<p>Cyber Hussaieen 💙</p>
+</section>
+
+<footer>Made specially for Dina Fateemah ✨</footer>
+
+<script>
+function star(){
+let s=document.createElement("span");
+s.className="star";
+s.innerHTML=["✦","★","✧","✨"][Math.floor(Math.random()*4)];
+s.style.left=Math.random()*100+"vw";
+s.style.fontSize=(12+Math.random()*20)+"px";
+let t=5+Math.random()*5;
+s.style.animationDuration=t+"s";
+document.body.appendChild(s);
+setTimeout(()=>s.remove(),t*1000);
+}
+setInterval(star,300);
+</script>
+</body>
+</html>

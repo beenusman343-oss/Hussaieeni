@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Wishes</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;font-family:Georgia,serif;color:#fff8e7;text-align:center;background:radial-gradient(circle at 20% 20%,#263d65,transparent 40%),linear-gradient(135deg,#050b1c,#101e3c,#071126);overflow-x:hidden}
+nav{padding:22px;background:#ffffff10;border-bottom:1px solid #d4af6744;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+nav a{color:#f4e6c1;text-decoration:none;margin:7px}
+nav a:hover{color:#e5bd70}
+.logo{font-size:27px;color:#e5bd70;font-weight:bold}
+main{padding:80px 20px}
+h1{font-size:clamp(35px,7vw,60px);margin:25px}
+h1 span{color:#e5bd70}
+p{line-height:1.9;color:#e3e7f2}
+.card{max-width:650px;margin:35px auto;padding:35px;background:#ffffff10;border:1px solid #d4af6766;border-radius:25px;backdrop-filter:blur(15px);box-shadow:0 10px 40px #0005}
+.card p{margin:15px}
+.btn{display:inline-block;padding:16px 32px;margin:25px;border-radius:40px;background:linear-gradient(100deg,#b88a3c,#f3d58d);color:#101b32;font-weight:bold;text-decoration:none}
+footer{padding:25px;color:#e5bd70}
+.star{position:fixed;top:-30px;color:#ffe5a0;pointer-events:none;z-index:5;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+@media(max-width:600px){nav{justify-content:center;gap:10px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">DF ✨</div>
+<div>
+<a href="index.html">Home</a>
+<a href="wishes.html">Wishes</a>
+<a href="moments.html">Moments</a>
+<a href="surprise.html">Surprise</a>
+</div>
+</nav>
+
+<main>
+<p>✦ A MESSAGE FROM THE HEART ✦</p>
+<h1>Dear <span>Dina Fateemah</span> 💛</h1>
+
+<div class="card">
+<h2 style="color:#e5bd70">Happy Birthday!</h2>
+<p>On your special day, I wish you happiness, peace, good health and success.</p>
+<p>May your dreams become reality and may every new day bring beautiful opportunities.</p>
+<p>May Allah bless your life, protect you and guide you towards everything good. Ameen.</p>
+<h2 style="color:#e5bd70">Keep Shining, Queen! 👑</h2>
+</div>
+
+<a href="moments.html" class="btn">Next Page →</a>
+</main>
+
+<footer>Hussaini Usman • Cyber Hussaieen</footer>
+
+<script>
+function star(){
+let s=document.createElement("span");
+s.className="star";s.innerHTML="✦";
+s.style.left=Math.random()*100+"vw";
+let t=6;s.style.animationDuration=t+"s";
+document.body.appendChild(s);
+setTimeout(()=>s.remove(),t*1000);
+}
+setInterval(star,350);
+</script>
+</body>
+</html>
